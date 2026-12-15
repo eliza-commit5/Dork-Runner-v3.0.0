@@ -1,20 +1,20 @@
-# Example dork file - all names, places, and handles are fictitious
-@case: 00-0000000 EXAMPLE
+# Example dork list - fictional subjects only.
+# Format: @case labels the run, @subject tags the searches below it,
+# @flag lists lowercase keywords that mark a hit for review. Lines with # are ignored.
+@case: 00-0000 SAMPLE
 
-@subject: Jane Q. Example
-@flag: example, smallville, sampleton, jqexample
-site:facebook.com "Jane Example" Smallville (Tennessee OR TN)
-site:facebook.com "Janie Example" (Tennessee OR TN)
-site:instagram.com "Jane Example" (Tennessee OR TN)
-(site:x.com OR site:twitter.com) "Jane Example" (Tennessee OR TN)
-site:linkedin.com/in "Jane Example" (Tennessee OR TN)
-"Jane Quinn Example"
-"jqexample"
-"555-555-0100"
-"5555550100"
+@subject: Jordan Avery Sample
+@flag: sample, springfield, shelbyville, jsample_77, sample towing llc
+"Jordan Avery Sample" -obituary
+site:facebook.com "Jordan Sample" Springfield (Tennessee OR TN) -obituary
+site:facebook.com "Jordy Sample" Springfield (Tennessee OR TN) -obituary
+site:instagram.com "Jordan Sample" (Tennessee OR TN)
+site:linkedin.com/in "Jordan Sample" (Tennessee OR TN)
+"jsample_77"
+"Sample Towing LLC" Springfield
+site:facebook.com "Marisol Sample"
 
-@subject: John R. Sample
-@flag: sample, smallville, example
-site:facebook.com "John Sample" Smallville (Tennessee OR TN)
-"Sample Hauling LLC" Smallville
-("Jane Example" OR "Janie Example") "John Sample" (Tennessee OR TN)
+@subject: Taylor Example
+@flag: example, ogdenville
+site:facebook.com "Taylor Example" Ogdenville (Tennessee OR TN)
+("Jordan Sample" OR "Jordy Sample") "Taylor Example" (Tennessee OR TN)

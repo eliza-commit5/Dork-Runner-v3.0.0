@@ -1,0 +1,3 @@
+# Pinned so every run uses a known, audited version (also keeps results reproducible).
+# To upgrade: change the version, reinstall, then run pip-audit (see SECURITY.md).
+ddgs==9.16.1

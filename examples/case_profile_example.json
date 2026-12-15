@@ -1,0 +1,57 @@
+{
+  "case_number": "00-0000",
+  "caption": "Sample v. Example",
+  "state": "TN",
+  "connection_dorks": true,
+  "subjects": [
+    {
+      "full_name": "Jordan Avery Sample",
+      "nicknames": [
+        "Jordy"
+      ],
+      "cities": [
+        "Springfield",
+        "Shelbyville"
+      ],
+      "handles": [
+        "jsample_77"
+      ],
+      "phones": [],
+      "emails": [],
+      "businesses": [
+        "Sample Towing LLC"
+      ],
+      "addresses": [],
+      "relatives": [
+        "Marisol Sample"
+      ],
+      "vins": [],
+      "plates": [],
+      "case_numbers": [],
+      "exclude": [
+        "obituary"
+      ],
+      "extra_flags": [],
+      "notes": "Fictional example subject."
+    },
+    {
+      "full_name": "Taylor Example",
+      "nicknames": [],
+      "cities": [
+        "Ogdenville"
+      ],
+      "handles": [],
+      "phones": [],
+      "emails": [],
+      "businesses": [],
+      "addresses": [],
+      "relatives": [],
+      "vins": [],
+      "plates": [],
+      "case_numbers": [],
+      "exclude": [],
+      "extra_flags": [],
+      "notes": ""
+    }
+  ]
+}
